@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MY AI ROOM</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at center, #17365c, #050b18 75%);
+  color: #e6f3ff;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 35px 16px;
+}
+h1 {
+  letter-spacing: 4px;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+.status {
+  color: #72e8c0;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+}
+.characters {
+  display: flex;
+  gap: 14px;
+  width: 100%;
+  max-width: 520px;
+}
+.character {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  background: rgba(50,100,160,.16);
+  border: 1px solid rgba(130,190,255,.35);
+  border-radius: 18px;
+  padding: 24px 8px;
+  box-shadow: 0 0 25px rgba(40,130,255,.12);
+}
+.avatar {
+  font-size: 65px;
+  margin: 12px 0 22px;
+}
+.name {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.role {
+  color: #9dbbdc;
+  font-size: 12px;
+  margin-top: 10px;
+}
+.message {
+  width: 100%;
+  max-width: 520px;
+  margin-top: 35px;
+  padding: 22px;
+  border: 1px solid rgba(130,190,255,.25);
+  border-radius: 14px;
+  text-align: center;
+  color: #b9d8f5;
+  background: rgba(10,25,48,.7);
+}
+</style>
+</head>
+<body>
+<h1>MY AI ROOM</h1>
+<div class="status">● TWO COMPANIONS ONLINE</div>
+
+<div class="characters">
+  <div class="character">
+    <div class="avatar">◈</div>
+    <div class="name">HAYATO</div>
+    <div class="role">ANALYSIS / SUPPORT</div>
+    <div class="role">待機中</div>
+  </div>
+  <div class="character">
+    <div class="avatar">🤖</div>
+    <div class="name">TACHIKOMA</div>
+    <div class="role">CURIOSITY / PARTNER</div>
+    <div class="role">待機中</div>
+  </div>
+</div>
+
+<div class="message">
+  SYSTEM READY<br><br>
+  2人のAIコンパニオンがあなたを待っています。
+</div>
+</body>
+</html>
